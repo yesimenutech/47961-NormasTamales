@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Norma's Tamales | Auténticos Tamales Mexicanos en Bay City, TX</title>
-  <meta name="description" content="Norma's Tamales en Bay City, TX. Especialistas en tamales mexicanos con receta casera, masa y sazón excepcional. Ordena en línea o visítanos en 1220 6th St.">
+  <title>Norma's Tamales | Auténticos Tamales Mexicanos en Bay City, Lolita & Edna, TX</title>
+  <meta name="description" content="Norma's Tamales Food Truck en Bay City, Lolita y Edna, TX. Especialistas en tamales mexicanos con receta casera, masa y sazón excepcional. Ordena en línea.">
   <link rel="canonical" href="https://normastamales.com/">
-  <meta property="og:title" content="Norma's Tamales | Tamales Mexicanos en Bay City, TX">
+  <meta property="og:title" content="Norma's Tamales | Tamales Mexicanos en Bay City, Lolita & Edna, TX">
   <meta property="og:description" content="Receta casera, masa y sazón que hacen un sabor excepcional. Tamales, Mexican Food & más.">
   <meta property="og:image" content="https://normastamales.com/img/portada.webp">
   <meta property="og:url" content="https://normastamales.com/">
   <meta property="og:type" content="restaurant">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Norma's Tamales | Tamales Mexicanos en Bay City, TX">
+  <meta name="twitter:title" content="Norma's Tamales | Tamales Mexicanos en Texas">
   <meta name="twitter:description" content="Receta casera, masa y sazón que hacen un sabor excepcional.">
   <meta name="twitter:image" content="https://normastamales.com/img/portada.webp">
   <link rel="icon" type="image/png" href="img/LogoNormasTamales.png">
@@ -23,33 +23,79 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Restaurant",
+    "@type": "FoodTruck",
     "name": "Norma's Tamales",
     "image": "https://normastamales.com/img/portada.webp",
     "servesCuisine": "Mexican, Tamales",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "1220 6th St",
-      "addressLocality": "Bay City",
-      "addressRegion": "TX",
-      "postalCode": "77414",
-      "addressCountry": "US"
-    },
     "telephone": "+1-361-235-1166",
     "url": "https://normastamales.com",
     "menu": "https://normastamales.onlineordering.io/en/menu",
-    "openingHoursSpecification": [
+    "areaServed": ["Bay City, TX", "Lolita, TX", "Edna, TX"],
+    "department": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "08:00",
-        "closes": "20:00"
+        "@type": "FoodEstablishment",
+        "name": "Norma's Tamales - Bay City",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3510 7th St",
+          "addressLocality": "Bay City",
+          "addressRegion": "TX",
+          "postalCode": "77414",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+            "opens": "05:30",
+            "closes": "13:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "07:00",
+            "closes": "15:00"
+          }
+        ]
       },
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Sunday",
-        "opens": "09:00",
-        "closes": "15:00"
+        "@type": "FoodEstablishment",
+        "name": "Norma's Tamales - Lolita",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "A un lado de las vías del tren",
+          "addressLocality": "Lolita",
+          "addressRegion": "TX",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday","Wednesday","Thursday"],
+            "opens": "15:00",
+            "closes": "19:45"
+          }
+        ]
+      },
+      {
+        "@type": "FoodEstablishment",
+        "name": "Norma's Tamales - Edna",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "302 N Wells St (al lado de NAPA Auto Parts)",
+          "addressLocality": "Edna",
+          "addressRegion": "TX",
+          "postalCode": "77957",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Friday",
+            "opens": "15:00",
+            "closes": "21:00"
+          }
+        ]
       }
     ],
     "sameAs": [
@@ -128,29 +174,14 @@
       filter: drop-shadow(0 4px 8px rgba(43,26,18,0.15));
     }
     @keyframes tamalFloat {
-      0% {
-        transform: translateY(0) rotate(0deg) scale(0.6);
-        opacity: 0;
-      }
-      10% {
-        opacity: 0.75;
-      }
-      50% {
-        opacity: 0.55;
-      }
-      90% {
-        opacity: 0.75;
-      }
-      100% {
-        transform: translateY(-110vh) rotate(360deg) scale(1.1);
-        opacity: 0;
-      }
+      0% { transform: translateY(0) rotate(0deg) scale(0.6); opacity: 0; }
+      10% { opacity: 0.75; }
+      50% { opacity: 0.55; }
+      90% { opacity: 0.75; }
+      100% { transform: translateY(-110vh) rotate(360deg) scale(1.1); opacity: 0; }
     }
     @media (max-width: 768px) {
-      .tamal-particle {
-        width: 32px;
-        height: 32px;
-      }
+      .tamal-particle { width: 32px; height: 32px; }
     }
     @media (prefers-reduced-motion: reduce) {
       .tamal-particles { display: none; }
@@ -310,11 +341,7 @@
       overflow: hidden;
       z-index: 2;
     }
-    .hero-bg {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-    }
+    .hero-bg { position: absolute; inset: 0; z-index: 0; }
     .hero-bg img {
       width: 100%;
       height: 100%;
@@ -427,20 +454,11 @@
     }
 
     /* ===== SEPARADOR ONDA ===== */
-    .wave-sep {
-      position: relative;
-      height: 70px;
-      margin-top: -1px;
-      z-index: 5;
-    }
+    .wave-sep { position: relative; height: 70px; margin-top: -1px; z-index: 5; }
     .wave-sep svg { width: 100%; height: 100%; display: block; }
 
     /* ===== SECCIÓN HISTORIA ===== */
-    .historia {
-      position: relative;
-      padding: 90px 0 100px;
-      z-index: 2;
-    }
+    .historia { position: relative; padding: 90px 0 100px; z-index: 2; }
     .historia-grid {
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
@@ -471,11 +489,7 @@
       color: var(--rojo-oscuro);
       margin-bottom: 22px;
     }
-    .historia-texto p {
-      color: var(--tinta-suave);
-      margin-bottom: 18px;
-      font-size: 1.05rem;
-    }
+    .historia-texto p { color: var(--tinta-suave); margin-bottom: 18px; font-size: 1.05rem; }
     .historia-texto .slogan-box {
       margin-top: 26px;
       padding: 22px 26px;
@@ -488,9 +502,7 @@
       font-weight: 700;
       line-height: 1.35;
     }
-    .historia-imagen {
-      position: relative;
-    }
+    .historia-imagen { position: relative; }
     .historia-imagen img {
       width: 100%;
       height: 520px;
@@ -529,7 +541,7 @@
       border: 4px solid var(--crema);
     }
 
-    /* ===== GALERÍA REDISEÑADA ===== */
+    /* ===== GALERÍA ===== */
     .menu-section {
       position: relative;
       padding: 110px 0 120px;
@@ -558,8 +570,8 @@
     }
     .section-head {
       text-align: center;
-      max-width: 700px;
-      margin: 0 auto 66px;
+      max-width: 720px;
+      margin: 0 auto 60px;
       position: relative;
       z-index: 1;
     }
@@ -578,12 +590,8 @@
       line-height: 1.08;
       margin-bottom: 16px;
     }
-    .section-head p {
-      color: var(--tinta-suave);
-      font-size: 1.08rem;
-    }
+    .section-head p { color: var(--tinta-suave); font-size: 1.08rem; }
 
-    /* MOSAICO ARTÍSTICO */
     .galeria-mosaico {
       display: grid;
       grid-template-columns: repeat(12, 1fr);
@@ -638,7 +646,6 @@
     }
     .galeria-item:hover::before { opacity: 1; }
     .galeria-item:hover::after { box-shadow: inset 0 0 0 2px var(--naranja); }
-
     .galeria-item .zoom-icon {
       position: absolute;
       top: 16px;
@@ -657,12 +664,8 @@
       box-shadow: 0 8px 22px -6px rgba(43,26,18,0.35);
     }
     .galeria-item .zoom-icon svg { width: 20px; height: 20px; stroke: var(--rojo); }
-    .galeria-item:hover .zoom-icon {
-      opacity: 1;
-      transform: scale(1) rotate(0deg);
-    }
+    .galeria-item:hover .zoom-icon { opacity: 1; transform: scale(1) rotate(0deg); }
 
-    /* Distribución asimétrica del mosaico */
     .galeria-item:nth-child(1) { grid-column: span 6; grid-row: span 5; }
     .galeria-item:nth-child(2) { grid-column: span 3; grid-row: span 3; }
     .galeria-item:nth-child(3) { grid-column: span 3; grid-row: span 3; }
@@ -671,33 +674,6 @@
     .galeria-item:nth-child(6) { grid-column: span 3; grid-row: span 3; }
     .galeria-item:nth-child(7) { grid-column: span 3; grid-row: span 3; }
     .galeria-item:nth-child(8) { grid-column: span 6; grid-row: span 3; }
-
-    @media (max-width: 1024px) {
-      .galeria-mosaico { grid-auto-rows: 78px; gap: 14px; }
-    }
-    @media (max-width: 860px) {
-      .galeria-mosaico {
-        grid-template-columns: repeat(6, 1fr);
-        grid-auto-rows: 78px;
-      }
-      .galeria-item:nth-child(1) { grid-column: span 6; grid-row: span 4; }
-      .galeria-item:nth-child(2) { grid-column: span 3; grid-row: span 3; }
-      .galeria-item:nth-child(3) { grid-column: span 3; grid-row: span 3; }
-      .galeria-item:nth-child(4) { grid-column: span 3; grid-row: span 2; }
-      .galeria-item:nth-child(5) { grid-column: span 3; grid-row: span 2; }
-      .galeria-item:nth-child(6) { grid-column: span 3; grid-row: span 3; }
-      .galeria-item:nth-child(7) { grid-column: span 3; grid-row: span 3; }
-      .galeria-item:nth-child(8) { grid-column: span 6; grid-row: span 3; }
-    }
-    @media (max-width: 600px) {
-      .galeria-mosaico {
-        grid-template-columns: 1fr;
-        grid-auto-rows: 230px;
-        gap: 16px;
-      }
-      .galeria-item:nth-child(n) { grid-column: span 1; grid-row: span 1; }
-      .galeria-item:nth-child(1) { grid-row: span 1; }
-    }
 
     /* ===== CTA BANNER ===== */
     .cta-banner {
@@ -738,11 +714,7 @@
       line-height: 1.1;
       margin-bottom: 18px;
     }
-    .cta-inner p {
-      font-size: 1.12rem;
-      opacity: 0.95;
-      margin-bottom: 32px;
-    }
+    .cta-inner p { font-size: 1.12rem; opacity: 0.95; margin-bottom: 32px; }
     .cta-inner .btn {
       background: var(--blanco);
       color: var(--rojo);
@@ -755,89 +727,170 @@
       box-shadow: 0 22px 50px -10px rgba(0,0,0,0.5);
     }
 
-    /* ===== SECCIÓN UBICACIÓN / CONTACTO ===== */
+    /* ===== SECCIÓN UBICACIONES FOOD TRUCK ===== */
     .ubicacion-section {
       padding: 100px 0;
       position: relative;
       z-index: 2;
     }
-    .ubicacion-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      gap: 50px;
-      align-items: stretch;
+    .foodtruck-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--degradado-suave);
+      border: 1px solid rgba(242,107,29,0.3);
+      color: var(--rojo);
+      padding: 8px 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 20px;
     }
-    .ubicacion-info {
+    .foodtruck-banner svg { width: 18px; height: 18px; stroke: var(--rojo); fill: none; stroke-width: 2; }
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-bottom: 40px;
+    }
+    .location-card {
       background: var(--blanco);
-      border-radius: 26px;
-      padding: 42px 38px;
+      border-radius: 24px;
+      padding: 34px 28px;
       box-shadow: var(--sombra-suave);
       border: 1px solid rgba(43,26,18,0.06);
       display: flex;
       flex-direction: column;
-      gap: 26px;
+      position: relative;
+      transition: transform 0.4s var(--transicion), box-shadow 0.4s var(--transicion);
     }
-    .info-bloque {
-      display: flex;
-      gap: 18px;
-      align-items: flex-start;
+    .location-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--sombra-fuerte);
     }
-    .info-icon {
-      width: 52px;
-      height: 52px;
-      flex-shrink: 0;
+    .location-number {
+      position: absolute;
+      top: 20px;
+      right: 22px;
+      font-family: 'Alfa Slab One', serif;
+      font-size: 2.2rem;
+      color: rgba(242,107,29,0.16);
+      line-height: 1;
+    }
+    .location-icon {
+      width: 54px;
+      height: 54px;
       border-radius: 16px;
+      background: var(--degradado);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 24px -8px rgba(184,29,19,0.5);
+    }
+    .location-icon svg { width: 26px; height: 26px; stroke: var(--blanco); fill: none; stroke-width: 2; }
+    .location-card h3 {
+      font-family: 'Alfa Slab One', serif;
+      font-size: 1.45rem;
+      color: var(--rojo-oscuro);
+      margin-bottom: 8px;
+    }
+    .location-address {
+      color: var(--tinta);
+      font-weight: 500;
+      font-size: 0.98rem;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+    .location-hours {
+      margin-top: auto;
+      padding-top: 18px;
+      border-top: 1px dashed rgba(43,26,18,0.15);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .location-hours li {
+      display: flex;
+      flex-direction: column;
+      font-size: 0.92rem;
+    }
+    .location-hours .day {
+      font-weight: 700;
+      color: var(--naranja);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .location-hours .time {
+      color: var(--tinta-suave);
+      font-weight: 500;
+    }
+    .location-card .btn-map {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      border: 2px solid var(--crema-oscuro);
+      color: var(--rojo);
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: all 0.3s var(--transicion);
+    }
+    .location-card .btn-map:hover {
+      background: var(--degradado);
+      border-color: transparent;
+      color: var(--blanco);
+    }
+    .location-card .btn-map svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; }
+
+    .contacto-bar {
+      background: var(--blanco);
+      border-radius: 22px;
+      padding: 26px 34px;
+      box-shadow: var(--sombra-suave);
+      border: 1px solid rgba(43,26,18,0.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .contacto-bar-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .contacto-bar-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
       background: var(--degradado-suave);
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
     }
-    .info-icon svg { width: 24px; height: 24px; stroke: var(--rojo); fill: none; stroke-width: 2; }
-    .info-bloque h3 {
+    .contacto-bar-icon svg { width: 22px; height: 22px; stroke: var(--rojo); fill: none; stroke-width: 2; }
+    .contacto-bar strong {
+      display: block;
       font-family: 'Alfa Slab One', serif;
-      font-size: 1.08rem;
+      font-size: 0.95rem;
       color: var(--rojo-oscuro);
-      margin-bottom: 4px;
     }
-    .info-bloque p, .info-bloque a {
+    .contacto-bar a, .contacto-bar span {
+      font-size: 0.95rem;
       color: var(--tinta-suave);
-      font-size: 0.98rem;
     }
-    .info-bloque a:hover { color: var(--rojo); }
-    .info-bloque .nota {
-      font-size: 0.82rem;
+    .contacto-bar a:hover { color: var(--rojo); }
+    .contacto-nota {
+      font-size: 0.85rem;
       color: var(--naranja);
       font-weight: 600;
-      margin-top: 6px;
-    }
-    .horarios-lista {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-top: 8px;
-      font-size: 0.94rem;
-    }
-    .horarios-lista li {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      color: var(--tinta-suave);
-    }
-    .horarios-lista li span:first-child { font-weight: 500; }
-    .mapa-wrap {
-      border-radius: 26px;
-      overflow: hidden;
-      box-shadow: var(--sombra-fuerte);
-      position: relative;
-      min-height: 480px;
-      border: 6px solid var(--blanco);
-      background: var(--crema-oscuro);
-    }
-    .mapa-wrap iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      filter: saturate(0.85) contrast(1.05);
     }
 
     /* ===== FOOTER ===== */
@@ -850,7 +903,7 @@
     }
     .footer-grid {
       display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      grid-template-columns: 1.4fr 0.9fr 0.9fr 1.3fr;
       gap: 44px;
       padding-bottom: 50px;
       border-bottom: 1px solid rgba(255,255,255,0.1);
@@ -871,9 +924,9 @@
       margin-bottom: 18px;
       letter-spacing: 0.5px;
     }
-    .footer ul li { margin-bottom: 10px; }
+    .footer ul li { margin-bottom: 10px; font-size: 0.92rem; }
     .footer ul a {
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       color: rgba(255,255,255,0.7);
       transition: all 0.3s var(--transicion);
       display: inline-flex;
@@ -881,11 +934,7 @@
       gap: 8px;
     }
     .footer ul a:hover { color: var(--naranja-claro); transform: translateX(4px); }
-    .social-row {
-      display: flex;
-      gap: 12px;
-      margin-top: 20px;
-    }
+    .social-row { display: flex; gap: 12px; margin-top: 20px; }
     .social-row a {
       width: 44px;
       height: 44px;
@@ -896,10 +945,7 @@
       justify-content: center;
       transition: all 0.35s var(--transicion);
     }
-    .social-row a:hover {
-      background: var(--degradado);
-      transform: translateY(-4px);
-    }
+    .social-row a:hover { background: var(--degradado); transform: translateY(-4px); }
     .social-row svg { width: 20px; height: 20px; fill: var(--blanco); }
     .footer-bottom {
       padding: 26px 0;
@@ -907,19 +953,15 @@
       font-size: 0.86rem;
       color: rgba(255,255,255,0.55);
     }
-    .footer-bottom a {
-      color: var(--naranja-claro);
-      font-weight: 600;
-      transition: color 0.3s;
-    }
+    .footer-bottom a { color: var(--naranja-claro); font-weight: 600; transition: color 0.3s; }
     .footer-bottom a:hover { color: var(--blanco); }
 
     /* ===== RESPONSIVE GENERAL ===== */
     @media (max-width: 1024px) {
       .historia-grid { gap: 40px; }
+      .galeria-mosaico { grid-auto-rows: 78px; gap: 14px; }
+      .locations-grid { grid-template-columns: 1fr; gap: 22px; }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
-      .ubicacion-grid { grid-template-columns: 1fr; }
-      .mapa-wrap { min-height: 380px; }
     }
     @media (max-width: 860px) {
       .nav {
@@ -943,6 +985,15 @@
       .historia-grid { grid-template-columns: 1fr; }
       .historia-imagen img { height: 400px; }
       .sello { width: 100px; height: 100px; font-size: 1rem; left: -10px; bottom: -20px; }
+      .galeria-mosaico { grid-template-columns: repeat(6, 1fr); grid-auto-rows: 78px; }
+      .galeria-item:nth-child(1) { grid-column: span 6; grid-row: span 4; }
+      .galeria-item:nth-child(2) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(3) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(4) { grid-column: span 3; grid-row: span 2; }
+      .galeria-item:nth-child(5) { grid-column: span 3; grid-row: span 2; }
+      .galeria-item:nth-child(6) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(7) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(8) { grid-column: span 6; grid-row: span 3; }
     }
     @media (max-width: 600px) {
       .logo-text .nombre { font-size: 1.1rem; }
@@ -950,7 +1001,9 @@
       .logo img { width: 44px; height: 44px; }
       .hero { min-height: 92vh; padding-top: 100px; }
       .hero-ctas .btn { width: 100%; }
-      .ubicacion-info { padding: 30px 24px; }
+      .galeria-mosaico { grid-template-columns: 1fr; grid-auto-rows: 230px; gap: 16px; }
+      .galeria-item:nth-child(n) { grid-column: span 1; grid-row: span 1; }
+      .contacto-bar { flex-direction: column; align-items: flex-start; padding: 24px 22px; }
       .footer-grid { grid-template-columns: 1fr; gap: 30px; }
       .footer-brand p { max-width: 100%; }
       .lang-toggle button { padding: 6px 9px; font-size: 0.76rem; }
@@ -983,7 +1036,7 @@
       <nav class="nav" id="nav" aria-label="Navegación principal">
         <a href="#historia" data-i18n="nav_historia">Nuestra Historia</a>
         <a href="#menu" data-i18n="nav_menu">Galería</a>
-        <a href="#ubicacion" data-i18n="nav_ubicacion">Ubicación</a>
+        <a href="#ubicacion" data-i18n="nav_ubicacion">Ubicaciones</a>
         <a href="https://normastamales.onlineordering.io/en/menu" target="_blank" rel="noopener" data-i18n="nav_ordenar" class="nav-cta-mobile" style="display:none;">Ordenar en línea</a>
       </nav>
 
@@ -1009,16 +1062,16 @@
       <div class="container hero-content">
         <span class="hero-badge">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.5 2.3 7.3L12 16.6 5.7 21l2.3-7.3-6-4.5h7.6z"/></svg>
-          <span data-i18n="hero_badge">Auténtico sabor mexicano</span>
+          <span data-i18n="hero_badge">Food Truck • Bay City, Lolita & Edna</span>
         </span>
         <h1>
           <span data-i18n="hero_titulo_1">Tamales que saben a casa</span>
           <span class="highlight" data-i18n="hero_titulo_2">hechos con el alma</span>
         </h1>
-        <p data-i18n="hero_parrafo">Receta casera, masa y sazón que hacen un sabor excepcional. En Norma's Tamales cada tamal se prepara con dedicación y tradición.</p>
+        <p data-i18n="hero_parrafo">Receta casera, masa y sazón que hacen un sabor excepcional. Encuéntranos en nuestras 3 paradas semanales entre Bay City, Lolita y Edna, TX.</p>
         <div class="hero-ctas">
           <a href="https://normastamales.onlineordering.io/en/menu" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="hero_cta_ordenar">Ordenar en línea</a>
-          <a href="#menu" class="btn btn-outline" data-i18n="hero_cta_menu">Ver galería</a>
+          <a href="#ubicacion" class="btn btn-outline" data-i18n="hero_cta_ubicaciones">Ver ubicaciones</a>
         </div>
       </div>
       <div class="hero-scroll" aria-hidden="true">
@@ -1041,7 +1094,7 @@
           <span class="etiqueta" data-i18n="historia_etiqueta">Nuestra esencia</span>
           <h2 data-i18n="historia_titulo">Tradición que se siente en cada bocado</h2>
           <p data-i18n="historia_p1">Norma's Tamales nace del amor por la cocina mexicana y de una receta familiar que ha pasado de generación en generación. Cada tamal se envuelve a mano, con masa suave y sazonada al punto exacto.</p>
-          <p data-i18n="historia_p2">En Bay City, Texas, somos el lugar donde vecinos y visitantes encuentran el auténtico sabor de los tamales caseros, acompañados de un ambiente alegre y familiar.</p>
+          <p data-i18n="historia_p2">Con nuestro food truck recorremos Bay City, Lolita y Edna, Texas, llevando el auténtico sabor de los tamales caseros directamente a nuestros vecinos y visitantes.</p>
           <div class="slogan-box" data-i18n="historia_slogan">"Nuestra receta, masa y sazón hacen un sabor excepcional para ti."</div>
         </div>
         <div class="historia-imagen">
@@ -1108,52 +1161,96 @@
       </div>
     </section>
 
-    <!-- UBICACIÓN -->
+    <!-- UBICACIONES (FOOD TRUCK) -->
     <section class="ubicacion-section" id="ubicacion">
       <div class="container">
         <div class="section-head">
-          <span class="etiqueta" data-i18n="ubicacion_etiqueta">Encuéntranos</span>
-          <h2 data-i18n="ubicacion_titulo">Visítanos en Bay City</h2>
-          <p data-i18n="ubicacion_desc">Estamos listos para recibirte con el mejor sazón mexicano.</p>
+          <div class="foodtruck-banner">
+            <svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <span data-i18n="ft_badge">Food Truck en movimiento</span>
+          </div>
+          <h2 data-i18n="ubicacion_titulo">Nuestras 3 ubicaciones</h2>
+          <p data-i18n="ubicacion_desc">Nos movemos durante la semana para llevarte el mejor sazón mexicano. ¡Revisa qué día nos toca cerca de ti!</p>
         </div>
-        <div class="ubicacion-grid">
-          <div class="ubicacion-info">
-            <div class="info-bloque">
-              <div class="info-icon">
-                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <h3 data-i18n="dir_titulo">Dirección</h3>
-                <p>1220 6th St, Bay City, TX 77414</p>
-              </div>
+
+        <div class="locations-grid">
+          <!-- UBICACIÓN 1: BAY CITY -->
+          <article class="location-card">
+            <span class="location-number" aria-hidden="true">01</span>
+            <div class="location-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
-            <div class="info-bloque">
-              <div class="info-icon">
-                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-              </div>
-              <div>
-                <h3 data-i18n="tel_titulo">Teléfono</h3>
-                <a href="tel:+13612351166">361-235-1166</a>
-              </div>
+            <h3>Bay City, TX</h3>
+            <p class="location-address">3510 7th St, Bay City, TX 77414</p>
+            <ul class="location-hours">
+              <li>
+                <span class="day" data-i18n="loc1_d1">Lunes a Viernes</span>
+                <span class="time">5:30 AM – 1:00 PM</span>
+              </li>
+              <li>
+                <span class="day" data-i18n="loc1_d2">Sábado</span>
+                <span class="time">7:00 AM – 3:00 PM</span>
+              </li>
+            </ul>
+            <a href="https://www.google.com/maps/search/?api=1&query=3510+7th+St,+Bay+City,+TX+77414" target="_blank" rel="noopener" class="btn-map">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <span data-i18n="btn_mapa">Cómo llegar</span>
+            </a>
+          </article>
+
+          <!-- UBICACIÓN 2: LOLITA -->
+          <article class="location-card">
+            <span class="location-number" aria-hidden="true">02</span>
+            <div class="location-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
-            <div class="info-bloque">
-              <div class="info-icon">
-                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              </div>
-              <div>
-                <h3 data-i18n="horario_titulo">Horarios</h3>
-                <ul class="horarios-lista">
-                  <li><span data-i18n="horario_lv">Lunes a Viernes</span><span>8:00 AM – 8:00 PM</span></li>
-                  <li><span data-i18n="horario_sab">Sábado</span><span>8:00 AM – 8:00 PM</span></li>
-                  <li><span data-i18n="horario_dom">Domingo</span><span>9:00 AM – 3:00 PM</span></li>
-                </ul>
-                <p class="nota" data-i18n="horario_nota">*Los horarios pueden variar. Te recomendamos llamar antes de visitarnos.</p>
-              </div>
+            <h3>Lolita, TX</h3>
+            <p class="location-address" data-i18n="loc2_addr">Ubicados a un lado de las vías del tren</p>
+            <ul class="location-hours">
+              <li>
+                <span class="day" data-i18n="loc2_d1">Martes a Jueves</span>
+                <span class="time">3:00 PM – 7:45 PM</span>
+              </li>
+            </ul>
+            <a href="https://www.google.com/maps/search/?api=1&query=Lolita,+TX" target="_blank" rel="noopener" class="btn-map">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <span data-i18n="btn_mapa">Ver en mapa</span>
+            </a>
+          </article>
+
+          <!-- UBICACIÓN 3: EDNA -->
+          <article class="location-card">
+            <span class="location-number" aria-hidden="true">03</span>
+            <div class="location-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Edna, TX</h3>
+            <p class="location-address" data-i18n="loc3_addr">302 N Wells St, Edna, TX 77957<br>(Al lado de NAPA Auto Parts)</p>
+            <ul class="location-hours">
+              <li>
+                <span class="day" data-i18n="loc3_d1">Viernes</span>
+                <span class="time">3:00 PM – 9:00 PM</span>
+              </li>
+            </ul>
+            <a href="https://www.google.com/maps/search/?api=1&query=302+N+Wells+St,+Edna,+TX+77957" target="_blank" rel="noopener" class="btn-map">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <span data-i18n="btn_mapa">Cómo llegar</span>
+            </a>
+          </article>
+        </div>
+
+        <!-- BARRA DE CONTACTO RÁPIDO -->
+        <div class="contacto-bar">
+          <div class="contacto-bar-item">
+            <div class="contacto-bar-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <strong data-i18n="tel_titulo">Teléfono</strong>
+              <a href="tel:+13612351166">361-235-1166</a>
             </div>
           </div>
-          <div class="mapa-wrap">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3476.693285772681!2d-95.9697906847458!3d28.98312398224806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864f73e1f1f1f1f1%3A0x1!2s1220%206th%20St%2C%20Bay%20City%2C%20TX%2077414!5e0!3m2!1ses!2sus!4v1700000000000" title="Mapa de ubicación de Norma's Tamales" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          </div>
+          <p class="contacto-nota" data-i18n="horario_nota">*Los horarios pueden variar. Te recomendamos llamar o revisar nuestras redes antes de visitarnos.</p>
         </div>
       </div>
     </section>
@@ -1171,7 +1268,7 @@
               <span class="sub">Tamales</span>
             </span>
           </a>
-          <p data-i18n="footer_desc">Auténticos tamales mexicanos hechos con receta casera, masa suave y sazón excepcional en Bay City, TX.</p>
+          <p data-i18n="footer_desc">Auténticos tamales mexicanos hechos con receta casera, masa suave y sazón excepcional en Bay City, Lolita & Edna, TX.</p>
           <div class="social-row">
             <a href="https://www.facebook.com/normastaqueria?_rdc=1&_rdr#" target="_blank" rel="noopener" aria-label="Facebook">
               <svg viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
@@ -1189,7 +1286,7 @@
           <ul>
             <li><a href="#historia" data-i18n="nav_historia">Nuestra Historia</a></li>
             <li><a href="#menu" data-i18n="nav_menu">Galería</a></li>
-            <li><a href="#ubicacion" data-i18n="nav_ubicacion">Ubicación</a></li>
+            <li><a href="#ubicacion" data-i18n="nav_ubicacion">Ubicaciones</a></li>
           </ul>
         </div>
         <div>
@@ -1200,9 +1297,11 @@
           </ul>
         </div>
         <div>
-          <h4 data-i18n="footer_direccion">Dirección</h4>
+          <h4 data-i18n="footer_ubicaciones">Ubicaciones</h4>
           <ul>
-            <li><a href="https://maps.google.com/?q=1220+6th+St,+Bay+City,+TX+77414" target="_blank" rel="noopener">1220 6th St, Bay City, TX 77414</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=3510+7th+St,+Bay+City,+TX+77414" target="_blank" rel="noopener">3510 7th St, Bay City, TX</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Lolita,+TX" target="_blank" rel="noopener" data-i18n="footer_lolita">Lolita, TX (Vías del tren)</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=302+N+Wells+St,+Edna,+TX+77957" target="_blank" rel="noopener">302 N Wells St, Edna, TX</a></li>
           </ul>
         </div>
       </div>
@@ -1275,20 +1374,20 @@
       es: {
         nav_historia: 'Nuestra Historia',
         nav_menu: 'Galería',
-        nav_ubicacion: 'Ubicación',
+        nav_ubicacion: 'Ubicaciones',
         nav_ordenar: 'Ordenar en línea',
         header_ordenar: 'Ordenar en línea',
-        hero_badge: 'Auténtico sabor mexicano',
+        hero_badge: 'Food Truck • Bay City, Lolita & Edna',
         hero_titulo_1: 'Tamales que saben a casa',
         hero_titulo_2: 'hechos con el alma',
-        hero_parrafo: 'Receta casera, masa y sazón que hacen un sabor excepcional. En Norma\'s Tamales cada tamal se prepara con dedicación y tradición.',
+        hero_parrafo: 'Receta casera, masa y sazón que hacen un sabor excepcional. Encuéntranos en nuestras 3 paradas semanales entre Bay City, Lolita y Edna, TX.',
         hero_cta_ordenar: 'Ordenar en línea',
-        hero_cta_menu: 'Ver galería',
+        hero_cta_ubicaciones: 'Ver ubicaciones',
         hero_scroll: 'Descubre más',
         historia_etiqueta: 'Nuestra esencia',
         historia_titulo: 'Tradición que se siente en cada bocado',
         historia_p1: 'Norma\'s Tamales nace del amor por la cocina mexicana y de una receta familiar que ha pasado de generación en generación. Cada tamal se envuelve a mano, con masa suave y sazonada al punto exacto.',
-        historia_p2: 'En Bay City, Texas, somos el lugar donde vecinos y visitantes encuentran el auténtico sabor de los tamales caseros, acompañados de un ambiente alegre y familiar.',
+        historia_p2: 'Con nuestro food truck recorremos Bay City, Lolita y Edna, Texas, llevando el auténtico sabor de los tamales caseros directamente a nuestros vecinos y visitantes.',
         historia_slogan: '"Nuestra receta, masa y sazón hacen un sabor excepcional para ti."',
         sello_texto: 'Hecho<br>a mano',
         menu_etiqueta: 'Lo más pedido',
@@ -1297,40 +1396,43 @@
         cta_titulo: '¿Se te antoja un tamal?',
         cta_desc: 'Ordena en línea y disfruta de nuestros tamales recién hechos, o llámanos para hacer tu pedido.',
         cta_boton: 'Ordenar en línea ahora',
-        ubicacion_etiqueta: 'Encuéntranos',
-        ubicacion_titulo: 'Visítanos en Bay City',
-        ubicacion_desc: 'Estamos listos para recibirte con el mejor sazón mexicano.',
-        dir_titulo: 'Dirección',
+        ft_badge: 'Food Truck en movimiento',
+        ubicacion_titulo: 'Nuestras 3 ubicaciones',
+        ubicacion_desc: 'Nos movemos durante la semana para llevarte el mejor sazón mexicano. ¡Revisa qué día nos toca cerca de ti!',
+        loc1_d1: 'Lunes a Viernes',
+        loc1_d2: 'Sábado',
+        loc2_addr: 'Ubicados a un lado de las vías del tren',
+        loc2_d1: 'Martes a Jueves',
+        loc3_addr: '302 N Wells St, Edna, TX 77957<br>(Al lado de NAPA Auto Parts)',
+        loc3_d1: 'Viernes',
+        btn_mapa: 'Cómo llegar',
         tel_titulo: 'Teléfono',
-        horario_titulo: 'Horarios',
-        horario_lv: 'Lunes a Viernes',
-        horario_sab: 'Sábado',
-        horario_dom: 'Domingo',
-        horario_nota: '*Los horarios pueden variar. Te recomendamos llamar antes de visitarnos.',
-        footer_desc: 'Auténticos tamales mexicanos hechos con receta casera, masa suave y sazón excepcional en Bay City, TX.',
+        horario_nota: '*Los horarios pueden variar. Te recomendamos llamar o revisar nuestras redes antes de visitarnos.',
+        footer_desc: 'Auténticos tamales mexicanos hechos con receta casera, masa suave y sazón excepcional en Bay City, Lolita & Edna, TX.',
         footer_navegacion: 'Navegación',
         footer_contacto: 'Contacto',
-        footer_direccion: 'Dirección',
+        footer_ubicaciones: 'Ubicaciones',
+        footer_lolita: 'Lolita, TX (Vías del tren)',
         footer_ordenar: 'Ordenar en línea',
         footer_derechos: 'Todos los derechos reservados'
       },
       en: {
         nav_historia: 'Our Story',
         nav_menu: 'Gallery',
-        nav_ubicacion: 'Location',
+        nav_ubicacion: 'Locations',
         nav_ordenar: 'Order Online',
         header_ordenar: 'Order Online',
-        hero_badge: 'Authentic Mexican flavor',
+        hero_badge: 'Food Truck • Bay City, Lolita & Edna',
         hero_titulo_1: 'Tamales that taste like home',
         hero_titulo_2: 'made with soul',
-        hero_parrafo: 'Homemade recipe, masa and seasoning that make an exceptional flavor. At Norma\'s Tamales every tamal is prepared with dedication and tradition.',
+        hero_parrafo: 'Homemade recipe, masa and seasoning that make an exceptional flavor. Find us at our 3 weekly stops across Bay City, Lolita, and Edna, TX.',
         hero_cta_ordenar: 'Order Online',
-        hero_cta_menu: 'View Gallery',
+        hero_cta_ubicaciones: 'View Locations',
         hero_scroll: 'Discover more',
         historia_etiqueta: 'Our essence',
         historia_titulo: 'Tradition you can taste in every bite',
         historia_p1: 'Norma\'s Tamales was born from a love for Mexican cuisine and a family recipe passed down through generations. Every tamal is hand-wrapped, with soft, perfectly seasoned masa.',
-        historia_p2: 'In Bay City, Texas, we are the place where locals and visitors find the authentic taste of homemade tamales, accompanied by a joyful and family-friendly atmosphere.',
+        historia_p2: 'With our food truck we travel across Bay City, Lolita, and Edna, Texas, bringing the authentic taste of homemade tamales directly to our neighbors and visitors.',
         historia_slogan: '"Our recipe, masa and seasoning make an exceptional flavor for you."',
         sello_texto: 'Hand<br>made',
         menu_etiqueta: 'Most ordered',
@@ -1339,20 +1441,23 @@
         cta_titulo: 'Craving a tamal?',
         cta_desc: 'Order online and enjoy our freshly made tamales, or call us to place your order.',
         cta_boton: 'Order Online Now',
-        ubicacion_etiqueta: 'Find us',
-        ubicacion_titulo: 'Visit us in Bay City',
-        ubicacion_desc: 'We are ready to welcome you with the best Mexican flavor.',
-        dir_titulo: 'Address',
+        ft_badge: 'Food Truck on the move',
+        ubicacion_titulo: 'Our 3 Locations',
+        ubicacion_desc: 'We move throughout the week to bring you the best Mexican flavor. Check which day we are near you!',
+        loc1_d1: 'Monday to Friday',
+        loc1_d2: 'Saturday',
+        loc2_addr: 'Located next to the railroad tracks',
+        loc2_d1: 'Tuesday to Thursday',
+        loc3_addr: '302 N Wells St, Edna, TX 77957<br>(Next to NAPA Auto Parts)',
+        loc3_d1: 'Friday',
+        btn_mapa: 'Get directions',
         tel_titulo: 'Phone',
-        horario_titulo: 'Hours',
-        horario_lv: 'Monday to Friday',
-        horario_sab: 'Saturday',
-        horario_dom: 'Sunday',
-        horario_nota: '*Hours may vary. We recommend calling before visiting.',
-        footer_desc: 'Authentic Mexican tamales made with a homemade recipe, soft masa and exceptional seasoning in Bay City, TX.',
+        horario_nota: '*Hours may vary. We recommend calling or checking our social media before visiting.',
+        footer_desc: 'Authentic Mexican tamales made with a homemade recipe, soft masa and exceptional seasoning in Bay City, Lolita & Edna, TX.',
         footer_navegacion: 'Navigation',
         footer_contacto: 'Contact',
-        footer_direccion: 'Address',
+        footer_ubicaciones: 'Locations',
+        footer_lolita: 'Lolita, TX (Railroad tracks)',
         footer_ordenar: 'Order Online',
         footer_derechos: 'All rights reserved'
       }
