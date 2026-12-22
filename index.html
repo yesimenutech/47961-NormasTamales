@@ -529,12 +529,13 @@
       border: 4px solid var(--crema);
     }
 
-    /* ===== GALERÍA ===== */
+    /* ===== GALERÍA REDISEÑADA ===== */
     .menu-section {
       position: relative;
-      padding: 100px 0;
+      padding: 110px 0 120px;
       background: var(--crema-oscuro);
       z-index: 2;
+      overflow: hidden;
     }
     .menu-section::before {
       content: "";
@@ -544,11 +545,23 @@
       background-size: 26px 26px;
       pointer-events: none;
     }
+    .menu-section::after {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242,107,29,0.12) 0%, transparent 70%);
+      top: -180px;
+      left: -160px;
+      pointer-events: none;
+    }
     .section-head {
       text-align: center;
       max-width: 700px;
-      margin: 0 auto 60px;
+      margin: 0 auto 66px;
       position: relative;
+      z-index: 1;
     }
     .section-head .etiqueta {
       font-family: 'Caveat', cursive;
@@ -570,67 +583,120 @@
       font-size: 1.08rem;
     }
 
-    /* GALERÍA LIMPIA */
-    .galeria-grid {
+    /* MOSAICO ARTÍSTICO */
+    .galeria-mosaico {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(12, 1fr);
+      grid-auto-rows: 92px;
+      gap: 16px;
       position: relative;
+      z-index: 1;
     }
     .galeria-item {
       position: relative;
-      aspect-ratio: 4 / 3;
-      border-radius: 22px;
+      border-radius: 20px;
       overflow: hidden;
-      box-shadow: 0 10px 30px -12px rgba(43,26,18,0.18);
-      transition: all 0.5s var(--transicion);
+      box-shadow: 0 14px 34px -14px rgba(43,26,18,0.28);
+      transition: all 0.6s var(--transicion);
       cursor: pointer;
       background: var(--crema);
+      isolation: isolate;
+      border: 4px solid var(--blanco);
     }
     .galeria-item img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.8s var(--transicion);
+      transition: transform 0.9s var(--transicion), filter 0.6s var(--transicion);
+    }
+    .galeria-item::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(43,26,18,0.55) 0%, rgba(43,26,18,0.08) 45%, transparent 70%);
+      opacity: 0;
+      transition: opacity 0.5s var(--transicion);
+      z-index: 1;
     }
     .galeria-item::after {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(43,26,18,0.45) 0%, transparent 50%);
-      opacity: 0;
-      transition: opacity 0.4s var(--transicion);
+      border-radius: 16px;
+      box-shadow: inset 0 0 0 0 var(--naranja);
+      transition: box-shadow 0.5s var(--transicion);
+      z-index: 2;
+      pointer-events: none;
     }
     .galeria-item:hover {
-      transform: translateY(-6px) scale(1.01);
-      box-shadow: 0 26px 50px -16px rgba(43,26,18,0.3);
+      transform: translateY(-8px);
+      box-shadow: 0 34px 60px -18px rgba(43,26,18,0.42);
     }
-    .galeria-item:hover img { transform: scale(1.1); }
-    .galeria-item:hover::after { opacity: 1; }
+    .galeria-item:hover img {
+      transform: scale(1.12);
+      filter: saturate(1.15) contrast(1.05);
+    }
+    .galeria-item:hover::before { opacity: 1; }
+    .galeria-item:hover::after { box-shadow: inset 0 0 0 2px var(--naranja); }
+
     .galeria-item .zoom-icon {
       position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%) scale(0.6);
-      width: 48px;
-      height: 48px;
-      background: rgba(255,255,255,0.9);
+      top: 16px;
+      right: 16px;
+      width: 44px;
+      height: 44px;
+      background: rgba(255,255,255,0.95);
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       opacity: 0;
-      transition: all 0.4s var(--transicion);
-      z-index: 2;
+      transform: scale(0.5) rotate(-25deg);
+      transition: all 0.5s var(--transicion);
+      z-index: 3;
+      box-shadow: 0 8px 22px -6px rgba(43,26,18,0.35);
     }
-    .galeria-item .zoom-icon svg { width: 22px; height: 22px; stroke: var(--rojo); }
+    .galeria-item .zoom-icon svg { width: 20px; height: 20px; stroke: var(--rojo); }
     .galeria-item:hover .zoom-icon {
       opacity: 1;
-      transform: translate(-50%, -50%) scale(1);
+      transform: scale(1) rotate(0deg);
     }
-    .galeria-item:nth-child(1) { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; min-height: 420px; }
-    @media (max-width: 900px) {
-      .galeria-item:nth-child(1) { grid-column: span 1; grid-row: span 1; min-height: 280px; }
+
+    /* Distribución asimétrica del mosaico */
+    .galeria-item:nth-child(1) { grid-column: span 6; grid-row: span 5; }
+    .galeria-item:nth-child(2) { grid-column: span 3; grid-row: span 3; }
+    .galeria-item:nth-child(3) { grid-column: span 3; grid-row: span 3; }
+    .galeria-item:nth-child(4) { grid-column: span 3; grid-row: span 2; }
+    .galeria-item:nth-child(5) { grid-column: span 3; grid-row: span 2; }
+    .galeria-item:nth-child(6) { grid-column: span 3; grid-row: span 3; }
+    .galeria-item:nth-child(7) { grid-column: span 3; grid-row: span 3; }
+    .galeria-item:nth-child(8) { grid-column: span 6; grid-row: span 3; }
+
+    @media (max-width: 1024px) {
+      .galeria-mosaico { grid-auto-rows: 78px; gap: 14px; }
+    }
+    @media (max-width: 860px) {
+      .galeria-mosaico {
+        grid-template-columns: repeat(6, 1fr);
+        grid-auto-rows: 78px;
+      }
+      .galeria-item:nth-child(1) { grid-column: span 6; grid-row: span 4; }
+      .galeria-item:nth-child(2) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(3) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(4) { grid-column: span 3; grid-row: span 2; }
+      .galeria-item:nth-child(5) { grid-column: span 3; grid-row: span 2; }
+      .galeria-item:nth-child(6) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(7) { grid-column: span 3; grid-row: span 3; }
+      .galeria-item:nth-child(8) { grid-column: span 6; grid-row: span 3; }
+    }
+    @media (max-width: 600px) {
+      .galeria-mosaico {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 230px;
+        gap: 16px;
+      }
+      .galeria-item:nth-child(n) { grid-column: span 1; grid-row: span 1; }
+      .galeria-item:nth-child(1) { grid-row: span 1; }
     }
 
     /* ===== CTA BANNER ===== */
@@ -848,7 +914,7 @@
     }
     .footer-bottom a:hover { color: var(--blanco); }
 
-    /* ===== RESPONSIVE ===== */
+    /* ===== RESPONSIVE GENERAL ===== */
     @media (max-width: 1024px) {
       .historia-grid { gap: 40px; }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
@@ -888,8 +954,6 @@
       .footer-grid { grid-template-columns: 1fr; gap: 30px; }
       .footer-brand p { max-width: 100%; }
       .lang-toggle button { padding: 6px 9px; font-size: 0.76rem; }
-      .galeria-grid { grid-template-columns: 1fr; }
-      .galeria-item:nth-child(1) { min-height: 260px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -998,7 +1062,7 @@
           <p data-i18n="menu_desc">Una selección visual de nuestros platillos estrella. Visita el menú completo para ordenar en línea.</p>
         </div>
 
-        <div class="galeria-grid">
+        <div class="galeria-mosaico">
           <div class="galeria-item">
             <img src="img/platillo1.jpeg" alt="Tamales de pollo en salsa verde" loading="lazy">
             <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
@@ -1165,7 +1229,6 @@
 
       const isMobile = window.innerWidth < 768;
       const count = isMobile ? 8 : 16;
-      const particles = [];
 
       for (let i = 0; i < count; i++) {
         const p = document.createElement('div');
@@ -1181,7 +1244,6 @@
         p.style.animationDelay = delay + 's';
         p.style.animationTimingFunction = 'linear';
         container.appendChild(p);
-        particles.push(p);
       }
     })();
 
