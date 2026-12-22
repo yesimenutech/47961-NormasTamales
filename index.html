@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Norma's Tamales | Auténticos Tamales Mexicanos en Bay City, TX</title>
+  <meta name="description" content="Norma's Tamales en Bay City, TX. Especialistas en tamales mexicanos con receta casera, masa y sazón excepcional. Ordena en línea o visítanos en 1220 6th St.">
+  <link rel="canonical" href="https://normastamales.com/">
+  <meta property="og:title" content="Norma's Tamales | Tamales Mexicanos en Bay City, TX">
+  <meta property="og:description" content="Receta casera, masa y sazón que hacen un sabor excepcional. Tamales, Mexican Food & más.">
+  <meta property="og:image" content="https://normastamales.com/img/portada.webp">
+  <meta property="og:url" content="https://normastamales.com/">
+  <meta property="og:type" content="restaurant">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Norma's Tamales | Tamales Mexicanos en Bay City, TX">
+  <meta name="twitter:description" content="Receta casera, masa y sazón que hacen un sabor excepcional.">
+  <meta name="twitter:image" content="https://normastamales.com/img/portada.webp">
+  <link rel="icon" type="image/png" href="img/LogoNormasTamales.png">
+  <link rel="apple-touch-icon" href="img/LogoNormasTamales.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Norma's Tamales",
+    "image": "https://normastamales.com/img/portada.webp",
+    "servesCuisine": "Mexican, Tamales",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1220 6th St",
+      "addressLocality": "Bay City",
+      "addressRegion": "TX",
+      "postalCode": "77414",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-361-235-1166",
+    "url": "https://normastamales.com",
+    "menu": "https://normastamales.onlineordering.io/en/menu",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "15:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/normastaqueria",
+      "https://www.instagram.com/normas_tamales_/",
+      "https://www.tiktok.com/@normas_tamales_"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --naranja: #F26B1D;
+      --naranja-claro: #FF9A3D;
+      --rojo: #B81D13;
+      --rojo-oscuro: #7A0F09;
+      --crema: #FDF6EC;
+      --crema-oscuro: #F2E4D0;
+      --tinta: #2B1A12;
+      --tinta-suave: #5A4032;
+      --blanco: #FFFFFF;
+      --degradado: linear-gradient(135deg, var(--naranja) 0%, var(--rojo) 100%);
+      --degradado-suave: linear-gradient(135deg, rgba(242,107,29,0.12) 0%, rgba(184,29,19,0.12) 100%);
+      --sombra-suave: 0 12px 40px -12px rgba(43,26,18,0.18);
+      --sombra-fuerte: 0 30px 70px -20px rgba(43,26,18,0.35);
+      --borde-radius: 18px;
+      --transicion: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: var(--crema);
+      color: var(--tinta);
+      line-height: 1.65;
+      overflow-x: hidden;
+      font-size: 17px;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    ul { list-style: none; }
+    .container { width: min(1240px, 92%); margin-inline: auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    :focus-visible { outline: 3px solid var(--naranja); outline-offset: 4px; border-radius: 4px; }
+
+    /* TEXTURA DE FONDO ARTESANAL */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(rgba(184,29,19,0.035) 1px, transparent 1px);
+      background-size: 22px 22px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ===== PARTÍCULAS DE TAMALITO ===== */
+    .tamal-particles {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .tamal-particle {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      background-image: url('img/tamalito.png');
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      opacity: 0;
+      will-change: transform, opacity;
+      animation: tamalFloat linear infinite;
+      filter: drop-shadow(0 4px 8px rgba(43,26,18,0.15));
+    }
+    @keyframes tamalFloat {
+      0% {
+        transform: translateY(0) rotate(0deg) scale(0.6);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.75;
+      }
+      50% {
+        opacity: 0.55;
+      }
+      90% {
+        opacity: 0.75;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg) scale(1.1);
+        opacity: 0;
+      }
+    }
+    @media (max-width: 768px) {
+      .tamal-particle {
+        width: 32px;
+        height: 32px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tamal-particles { display: none; }
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 14px 0;
+      transition: all 0.4s var(--transicion);
+      background: rgba(253,246,236,0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(43,26,18,0.07);
+    }
+    .header.scrolled {
+      padding: 8px 0;
+      box-shadow: 0 6px 30px -10px rgba(43,26,18,0.15);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .logo img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      border-radius: 12px;
+      transition: transform 0.4s var(--transicion);
+    }
+    .logo:hover img { transform: rotate(-4deg) scale(1.05); }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .logo-text .nombre {
+      font-family: 'Alfa Slab One', serif;
+      font-size: 1.35rem;
+      color: var(--rojo);
+      letter-spacing: 0.5px;
+    }
+    .logo-text .sub {
+      font-family: 'Caveat', cursive;
+      font-size: 1.05rem;
+      color: var(--naranja);
+      font-weight: 700;
+      margin-top: -2px;
+    }
+    .nav { display: flex; align-items: center; gap: 6px; }
+    .nav a {
+      padding: 9px 16px;
+      font-weight: 500;
+      font-size: 0.96rem;
+      color: var(--tinta-suave);
+      border-radius: 999px;
+      transition: all 0.3s var(--transicion);
+      position: relative;
+    }
+    .nav a:hover {
+      color: var(--rojo);
+      background: rgba(242,107,29,0.1);
+    }
+    .header-actions { display: flex; align-items: center; gap: 12px; }
+    .lang-toggle {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--crema-oscuro);
+      border-radius: 999px;
+      padding: 4px;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .lang-toggle button {
+      padding: 6px 12px;
+      border-radius: 999px;
+      color: var(--tinta-suave);
+      transition: all 0.3s var(--transicion);
+      letter-spacing: 0.5px;
+    }
+    .lang-toggle button.active {
+      background: var(--degradado);
+      color: var(--blanco);
+      box-shadow: 0 4px 14px -4px var(--rojo);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: all 0.35s var(--transicion);
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--degradado);
+      color: var(--blanco);
+      box-shadow: 0 10px 26px -8px rgba(184,29,19,0.6);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px -8px rgba(184,29,19,0.7);
+    }
+    .btn-outline {
+      border: 2px solid var(--rojo);
+      color: var(--rojo);
+      background: transparent;
+    }
+    .btn-outline:hover {
+      background: var(--rojo);
+      color: var(--blanco);
+      transform: translateY(-2px);
+    }
+    .hamburger {
+      display: none;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--crema-oscuro);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .hamburger span {
+      width: 22px;
+      height: 2.5px;
+      background: var(--rojo);
+      border-radius: 2px;
+      transition: all 0.3s var(--transicion);
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 60px;
+      overflow: hidden;
+      z-index: 2;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transform: scale(1.05);
+      animation: heroZoom 18s ease-in-out infinite alternate;
+    }
+    @keyframes heroZoom {
+      from { transform: scale(1.05); }
+      to { transform: scale(1.12); }
+    }
+    .hero-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, rgba(43,26,18,0.82) 0%, rgba(122,15,9,0.62) 45%, rgba(184,29,19,0.35) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      color: var(--blanco);
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.14);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      animation: fadeUp 0.8s var(--transicion) both;
+    }
+    .hero-badge svg { width: 16px; height: 16px; fill: var(--naranja-claro); }
+    .hero h1 {
+      font-family: 'Alfa Slab One', serif;
+      font-size: clamp(2.8rem, 6.5vw, 5rem);
+      line-height: 1.02;
+      margin-bottom: 22px;
+      text-shadow: 0 6px 30px rgba(0,0,0,0.35);
+      animation: fadeUp 0.8s 0.1s var(--transicion) both;
+    }
+    .hero h1 .highlight {
+      color: var(--naranja-claro);
+      display: block;
+      font-family: 'Caveat', cursive;
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 700;
+      margin-top: 6px;
+      text-shadow: none;
+    }
+    .hero p {
+      font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+      max-width: 560px;
+      color: rgba(255,255,255,0.92);
+      margin-bottom: 36px;
+      animation: fadeUp 0.8s 0.2s var(--transicion) both;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      animation: fadeUp 0.8s 0.3s var(--transicion) both;
+    }
+    .hero-ctas .btn-primary {
+      background: var(--degradado);
+      box-shadow: 0 14px 40px -10px rgba(242,107,29,0.7);
+    }
+    .hero-ctas .btn-outline {
+      border-color: rgba(255,255,255,0.7);
+      color: var(--blanco);
+    }
+    .hero-ctas .btn-outline:hover {
+      background: var(--blanco);
+      color: var(--rojo);
+      border-color: var(--blanco);
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      color: var(--blanco);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.8;
+      animation: bounce 2.2s infinite;
+    }
+    .hero-scroll svg { width: 20px; height: 20px; stroke: var(--blanco); }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ===== SEPARADOR ONDA ===== */
+    .wave-sep {
+      position: relative;
+      height: 70px;
+      margin-top: -1px;
+      z-index: 5;
+    }
+    .wave-sep svg { width: 100%; height: 100%; display: block; }
+
+    /* ===== SECCIÓN HISTORIA ===== */
+    .historia {
+      position: relative;
+      padding: 90px 0 100px;
+      z-index: 2;
+    }
+    .historia-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .historia-texto .etiqueta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Caveat', cursive;
+      font-size: 1.4rem;
+      color: var(--naranja);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .historia-texto .etiqueta::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--naranja);
+      border-radius: 2px;
+    }
+    .historia-texto h2 {
+      font-family: 'Alfa Slab One', serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1;
+      color: var(--rojo-oscuro);
+      margin-bottom: 22px;
+    }
+    .historia-texto p {
+      color: var(--tinta-suave);
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+    .historia-texto .slogan-box {
+      margin-top: 26px;
+      padding: 22px 26px;
+      background: var(--degradado-suave);
+      border-left: 4px solid var(--naranja);
+      border-radius: 0 16px 16px 0;
+      font-family: 'Caveat', cursive;
+      font-size: 1.45rem;
+      color: var(--rojo);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    .historia-imagen {
+      position: relative;
+    }
+    .historia-imagen img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      border-radius: 28px;
+      box-shadow: var(--sombra-fuerte);
+    }
+    .historia-imagen::before {
+      content: "";
+      position: absolute;
+      inset: -16px -16px 16px 16px;
+      border: 2px solid var(--naranja);
+      border-radius: 28px;
+      z-index: -1;
+      opacity: 0.5;
+    }
+    .sello {
+      position: absolute;
+      bottom: -26px;
+      left: -20px;
+      width: 120px;
+      height: 120px;
+      background: var(--degradado);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--blanco);
+      font-family: 'Caveat', cursive;
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.15;
+      box-shadow: 0 14px 34px -8px rgba(184,29,19,0.6);
+      transform: rotate(-10deg);
+      border: 4px solid var(--crema);
+    }
+
+    /* ===== GALERÍA ===== */
+    .menu-section {
+      position: relative;
+      padding: 100px 0;
+      background: var(--crema-oscuro);
+      z-index: 2;
+    }
+    .menu-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(184,29,19,0.05) 1.5px, transparent 1.5px);
+      background-size: 26px 26px;
+      pointer-events: none;
+    }
+    .section-head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 60px;
+      position: relative;
+    }
+    .section-head .etiqueta {
+      font-family: 'Caveat', cursive;
+      font-size: 1.5rem;
+      color: var(--naranja);
+      font-weight: 700;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .section-head h2 {
+      font-family: 'Alfa Slab One', serif;
+      font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+      color: var(--rojo-oscuro);
+      line-height: 1.08;
+      margin-bottom: 16px;
+    }
+    .section-head p {
+      color: var(--tinta-suave);
+      font-size: 1.08rem;
+    }
+
+    /* GALERÍA LIMPIA */
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+      position: relative;
+    }
+    .galeria-item {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px -12px rgba(43,26,18,0.18);
+      transition: all 0.5s var(--transicion);
+      cursor: pointer;
+      background: var(--crema);
+    }
+    .galeria-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s var(--transicion);
+    }
+    .galeria-item::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(43,26,18,0.45) 0%, transparent 50%);
+      opacity: 0;
+      transition: opacity 0.4s var(--transicion);
+    }
+    .galeria-item:hover {
+      transform: translateY(-6px) scale(1.01);
+      box-shadow: 0 26px 50px -16px rgba(43,26,18,0.3);
+    }
+    .galeria-item:hover img { transform: scale(1.1); }
+    .galeria-item:hover::after { opacity: 1; }
+    .galeria-item .zoom-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.6);
+      width: 48px;
+      height: 48px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: all 0.4s var(--transicion);
+      z-index: 2;
+    }
+    .galeria-item .zoom-icon svg { width: 22px; height: 22px; stroke: var(--rojo); }
+    .galeria-item:hover .zoom-icon {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+    .galeria-item:nth-child(1) { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; min-height: 420px; }
+    @media (max-width: 900px) {
+      .galeria-item:nth-child(1) { grid-column: span 1; grid-row: span 1; min-height: 280px; }
+    }
+
+    /* ===== CTA BANNER ===== */
+    .cta-banner {
+      position: relative;
+      padding: 90px 0;
+      background: var(--degradado);
+      color: var(--blanco);
+      overflow: hidden;
+      z-index: 2;
+    }
+    .cta-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.08) 2px, transparent 2px);
+      background-size: 34px 34px;
+    }
+    .cta-banner::after {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.07);
+      top: -160px;
+      right: -100px;
+    }
+    .cta-inner {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 760px;
+      margin-inline: auto;
+    }
+    .cta-inner h2 {
+      font-family: 'Alfa Slab One', serif;
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+    .cta-inner p {
+      font-size: 1.12rem;
+      opacity: 0.95;
+      margin-bottom: 32px;
+    }
+    .cta-inner .btn {
+      background: var(--blanco);
+      color: var(--rojo);
+      padding: 16px 40px;
+      font-size: 1.05rem;
+      box-shadow: 0 16px 40px -10px rgba(0,0,0,0.4);
+    }
+    .cta-inner .btn:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 22px 50px -10px rgba(0,0,0,0.5);
+    }
+
+    /* ===== SECCIÓN UBICACIÓN / CONTACTO ===== */
+    .ubicacion-section {
+      padding: 100px 0;
+      position: relative;
+      z-index: 2;
+    }
+    .ubicacion-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 50px;
+      align-items: stretch;
+    }
+    .ubicacion-info {
+      background: var(--blanco);
+      border-radius: 26px;
+      padding: 42px 38px;
+      box-shadow: var(--sombra-suave);
+      border: 1px solid rgba(43,26,18,0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+    .info-bloque {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .info-icon {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      background: var(--degradado-suave);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .info-icon svg { width: 24px; height: 24px; stroke: var(--rojo); fill: none; stroke-width: 2; }
+    .info-bloque h3 {
+      font-family: 'Alfa Slab One', serif;
+      font-size: 1.08rem;
+      color: var(--rojo-oscuro);
+      margin-bottom: 4px;
+    }
+    .info-bloque p, .info-bloque a {
+      color: var(--tinta-suave);
+      font-size: 0.98rem;
+    }
+    .info-bloque a:hover { color: var(--rojo); }
+    .info-bloque .nota {
+      font-size: 0.82rem;
+      color: var(--naranja);
+      font-weight: 600;
+      margin-top: 6px;
+    }
+    .horarios-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: 0.94rem;
+    }
+    .horarios-lista li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--tinta-suave);
+    }
+    .horarios-lista li span:first-child { font-weight: 500; }
+    .mapa-wrap {
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: var(--sombra-fuerte);
+      position: relative;
+      min-height: 480px;
+      border: 6px solid var(--blanco);
+      background: var(--crema-oscuro);
+    }
+    .mapa-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      filter: saturate(0.85) contrast(1.05);
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--tinta);
+      color: rgba(255,255,255,0.82);
+      padding: 70px 0 0;
+      position: relative;
+      z-index: 2;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 44px;
+      padding-bottom: 50px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-brand .logo img { width: 60px; height: 60px; background: var(--blanco); border-radius: 14px; padding: 4px; }
+    .footer-brand .logo-text .nombre { color: var(--naranja-claro); }
+    .footer-brand .logo-text .sub { color: var(--naranja); }
+    .footer-brand p {
+      margin-top: 18px;
+      font-size: 0.94rem;
+      color: rgba(255,255,255,0.65);
+      max-width: 300px;
+    }
+    .footer h4 {
+      font-family: 'Alfa Slab One', serif;
+      font-size: 1rem;
+      color: var(--blanco);
+      margin-bottom: 18px;
+      letter-spacing: 0.5px;
+    }
+    .footer ul li { margin-bottom: 10px; }
+    .footer ul a {
+      font-size: 0.94rem;
+      color: rgba(255,255,255,0.7);
+      transition: all 0.3s var(--transicion);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .footer ul a:hover { color: var(--naranja-claro); transform: translateX(4px); }
+    .social-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .social-row a {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.35s var(--transicion);
+    }
+    .social-row a:hover {
+      background: var(--degradado);
+      transform: translateY(-4px);
+    }
+    .social-row svg { width: 20px; height: 20px; fill: var(--blanco); }
+    .footer-bottom {
+      padding: 26px 0;
+      text-align: center;
+      font-size: 0.86rem;
+      color: rgba(255,255,255,0.55);
+    }
+    .footer-bottom a {
+      color: var(--naranja-claro);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    .footer-bottom a:hover { color: var(--blanco); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .historia-grid { gap: 40px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+      .ubicacion-grid { grid-template-columns: 1fr; }
+      .mapa-wrap { min-height: 380px; }
+    }
+    @media (max-width: 860px) {
+      .nav {
+        position: fixed;
+        top: 0; right: -100%;
+        width: min(320px, 82%);
+        height: 100vh;
+        background: var(--crema);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 100px 28px 40px;
+        gap: 6px;
+        box-shadow: -20px 0 60px rgba(43,26,18,0.2);
+        transition: right 0.45s var(--transicion);
+        z-index: 999;
+      }
+      .nav.open { right: 0; }
+      .nav a { width: 100%; font-size: 1.1rem; padding: 14px 16px; }
+      .hamburger { display: flex; z-index: 1001; }
+      .header-actions .btn-primary { display: none; }
+      .historia-grid { grid-template-columns: 1fr; }
+      .historia-imagen img { height: 400px; }
+      .sello { width: 100px; height: 100px; font-size: 1rem; left: -10px; bottom: -20px; }
+    }
+    @media (max-width: 600px) {
+      .logo-text .nombre { font-size: 1.1rem; }
+      .logo-text .sub { font-size: 0.9rem; }
+      .logo img { width: 44px; height: 44px; }
+      .hero { min-height: 92vh; padding-top: 100px; }
+      .hero-ctas .btn { width: 100%; }
+      .ubicacion-info { padding: 30px 24px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+      .footer-brand p { max-width: 100%; }
+      .lang-toggle button { padding: 6px 9px; font-size: 0.76rem; }
+      .galeria-grid { grid-template-columns: 1fr; }
+      .galeria-item:nth-child(1) { min-height: 260px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      .hero-bg img { animation: none; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PARTÍCULAS DE TAMALITO -->
+  <div class="tamal-particles" id="tamalParticles" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Norma's Tamales - Inicio">
+        <img src="img/LogoNormasTamales.png" alt="Logo de Norma's Tamales">
+        <span class="logo-text">
+          <span class="nombre">Norma's</span>
+          <span class="sub">Tamales</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#historia" data-i18n="nav_historia">Nuestra Historia</a>
+        <a href="#menu" data-i18n="nav_menu">Galería</a>
+        <a href="#ubicacion" data-i18n="nav_ubicacion">Ubicación</a>
+        <a href="https://normastamales.onlineordering.io/en/menu" target="_blank" rel="noopener" data-i18n="nav_ordenar" class="nav-cta-mobile" style="display:none;">Ordenar en línea</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Selector de idioma">
+          <button id="btn-es" class="active" aria-pressed="true">ES</button>
+          <button id="btn-en" aria-pressed="false">EN</button>
+        </div>
+        <a href="https://normastamales.onlineordering.io/en/menu" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="header_ordenar">Ordenar en línea</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg">
+        <img src="img/portada.webp" alt="Tamales mexicanos caseros de Norma's Tamales" fetchpriority="high">
+      </div>
+      <div class="container hero-content">
+        <span class="hero-badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.5 2.3 7.3L12 16.6 5.7 21l2.3-7.3-6-4.5h7.6z"/></svg>
+          <span data-i18n="hero_badge">Auténtico sabor mexicano</span>
+        </span>
+        <h1>
+          <span data-i18n="hero_titulo_1">Tamales que saben a casa</span>
+          <span class="highlight" data-i18n="hero_titulo_2">hechos con el alma</span>
+        </h1>
+        <p data-i18n="hero_parrafo">Receta casera, masa y sazón que hacen un sabor excepcional. En Norma's Tamales cada tamal se prepara con dedicación y tradición.</p>
+        <div class="hero-ctas">
+          <a href="https://normastamales.onlineordering.io/en/menu" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="hero_cta_ordenar">Ordenar en línea</a>
+          <a href="#menu" class="btn btn-outline" data-i18n="hero_cta_menu">Ver galería</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span data-i18n="hero_scroll">Descubre más</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- ONDA SEPARADORA -->
+    <div class="wave-sep" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,0 C360,70 1080,0 1440,60 L1440,70 L0,70 Z" fill="#FDF6EC"/>
+      </svg>
+    </div>
+
+    <!-- HISTORIA -->
+    <section class="historia" id="historia">
+      <div class="container historia-grid">
+        <div class="historia-texto">
+          <span class="etiqueta" data-i18n="historia_etiqueta">Nuestra esencia</span>
+          <h2 data-i18n="historia_titulo">Tradición que se siente en cada bocado</h2>
+          <p data-i18n="historia_p1">Norma's Tamales nace del amor por la cocina mexicana y de una receta familiar que ha pasado de generación en generación. Cada tamal se envuelve a mano, con masa suave y sazonada al punto exacto.</p>
+          <p data-i18n="historia_p2">En Bay City, Texas, somos el lugar donde vecinos y visitantes encuentran el auténtico sabor de los tamales caseros, acompañados de un ambiente alegre y familiar.</p>
+          <div class="slogan-box" data-i18n="historia_slogan">"Nuestra receta, masa y sazón hacen un sabor excepcional para ti."</div>
+        </div>
+        <div class="historia-imagen">
+          <img src="img/platillo1.jpeg" alt="Preparación artesanal de tamales en Norma's Tamales" loading="lazy">
+          <div class="sello" aria-hidden="true">
+            <span data-i18n="sello_texto">Hecho<br>a mano</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="etiqueta" data-i18n="menu_etiqueta">Lo más pedido</span>
+          <h2 data-i18n="menu_titulo">Nuestra galería</h2>
+          <p data-i18n="menu_desc">Una selección visual de nuestros platillos estrella. Visita el menú completo para ordenar en línea.</p>
+        </div>
+
+        <div class="galeria-grid">
+          <div class="galeria-item">
+            <img src="img/platillo1.jpeg" alt="Tamales de pollo en salsa verde" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+          <div class="galeria-item">
+            <img src="img/platillo2.jpeg" alt="Tamales de puerco en salsa roja" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+          <div class="galeria-item">
+            <img src="img/platillo3.jpeg" alt="Tamales dulces de piña" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+          <div class="galeria-item">
+            <img src="img/platillo4.jpeg" alt="Tamales de rajas con queso" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+          <div class="galeria-item">
+            <img src="img/platillo5.jpeg" alt="Tamales de elote tierno" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+          <div class="galeria-item">
+            <img src="img/platillo6.jpeg" alt="Tamales de frijol con queso" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+          <div class="galeria-item">
+            <img src="img/platillo7.jpeg" alt="Platillo mexicano de Norma's Tamales" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+          <div class="galeria-item">
+            <img src="img/platillo8.jpg" alt="Especialidad de la casa en Norma's Tamales" loading="lazy">
+            <div class="zoom-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <h2 data-i18n="cta_titulo">¿Se te antoja un tamal?</h2>
+        <p data-i18n="cta_desc">Ordena en línea y disfruta de nuestros tamales recién hechos, o llámanos para hacer tu pedido.</p>
+        <a href="https://normastamales.onlineordering.io/en/menu" target="_blank" rel="noopener" class="btn" data-i18n="cta_boton">Ordenar en línea ahora</a>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="ubicacion-section" id="ubicacion">
+      <div class="container">
+        <div class="section-head">
+          <span class="etiqueta" data-i18n="ubicacion_etiqueta">Encuéntranos</span>
+          <h2 data-i18n="ubicacion_titulo">Visítanos en Bay City</h2>
+          <p data-i18n="ubicacion_desc">Estamos listos para recibirte con el mejor sazón mexicano.</p>
+        </div>
+        <div class="ubicacion-grid">
+          <div class="ubicacion-info">
+            <div class="info-bloque">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="dir_titulo">Dirección</h3>
+                <p>1220 6th St, Bay City, TX 77414</p>
+              </div>
+            </div>
+            <div class="info-bloque">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="tel_titulo">Teléfono</h3>
+                <a href="tel:+13612351166">361-235-1166</a>
+              </div>
+            </div>
+            <div class="info-bloque">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="horario_titulo">Horarios</h3>
+                <ul class="horarios-lista">
+                  <li><span data-i18n="horario_lv">Lunes a Viernes</span><span>8:00 AM – 8:00 PM</span></li>
+                  <li><span data-i18n="horario_sab">Sábado</span><span>8:00 AM – 8:00 PM</span></li>
+                  <li><span data-i18n="horario_dom">Domingo</span><span>9:00 AM – 3:00 PM</span></li>
+                </ul>
+                <p class="nota" data-i18n="horario_nota">*Los horarios pueden variar. Te recomendamos llamar antes de visitarnos.</p>
+              </div>
+            </div>
+          </div>
+          <div class="mapa-wrap">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3476.693285772681!2d-95.9697906847458!3d28.98312398224806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864f73e1f1f1f1f1%3A0x1!2s1220%206th%20St%2C%20Bay%20City%2C%20TX%2077414!5e0!3m2!1ses!2sus!4v1700000000000" title="Mapa de ubicación de Norma's Tamales" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="Norma's Tamales - Inicio">
+            <img src="img/LogoNormasTamales.png" alt="Logo de Norma's Tamales">
+            <span class="logo-text">
+              <span class="nombre">Norma's</span>
+              <span class="sub">Tamales</span>
+            </span>
+          </a>
+          <p data-i18n="footer_desc">Auténticos tamales mexicanos hechos con receta casera, masa suave y sazón excepcional en Bay City, TX.</p>
+          <div class="social-row">
+            <a href="https://www.facebook.com/normastaqueria?_rdc=1&_rdr#" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/normas_tamales_/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@normas_tamales_" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer_navegacion">Navegación</h4>
+          <ul>
+            <li><a href="#historia" data-i18n="nav_historia">Nuestra Historia</a></li>
+            <li><a href="#menu" data-i18n="nav_menu">Galería</a></li>
+            <li><a href="#ubicacion" data-i18n="nav_ubicacion">Ubicación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_contacto">Contacto</h4>
+          <ul>
+            <li><a href="tel:+13612351166">361-235-1166</a></li>
+            <li><a href="https://normastamales.onlineordering.io/en/menu" target="_blank" rel="noopener" data-i18n="footer_ordenar">Ordenar en línea</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_direccion">Dirección</h4>
+          <ul>
+            <li><a href="https://maps.google.com/?q=1220+6th+St,+Bay+City,+TX+77414" target="_blank" rel="noopener">1220 6th St, Bay City, TX 77414</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span id="year-copy"></span> &nbsp;|&nbsp; <span data-i18n="footer_derechos">Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ===== AÑO DINÁMICO =====
+    (function() {
+      const yearEl = document.getElementById('year-copy');
+      const currentYear = new Date().getFullYear();
+      yearEl.innerHTML = '© 2015 - ' + currentYear + ' Powered by <a href="https://menutech.xyz" target="_blank" rel="noopener">Menutech</a>';
+    })();
+
+    // ===== PARTÍCULAS DE TAMALITO =====
+    (function() {
+      const container = document.getElementById('tamalParticles');
+      if (!container) return;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion) return;
+
+      const isMobile = window.innerWidth < 768;
+      const count = isMobile ? 8 : 16;
+      const particles = [];
+
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('div');
+        p.className = 'tamal-particle';
+        const size = isMobile ? (22 + Math.random() * 14) : (34 + Math.random() * 26);
+        p.style.width = size + 'px';
+        p.style.height = size + 'px';
+        p.style.left = (Math.random() * 100) + '%';
+        p.style.bottom = (-10 - Math.random() * 20) + '%';
+        const duration = 18 + Math.random() * 22;
+        const delay = -Math.random() * duration;
+        p.style.animationDuration = duration + 's';
+        p.style.animationDelay = delay + 's';
+        p.style.animationTimingFunction = 'linear';
+        container.appendChild(p);
+        particles.push(p);
+      }
+    })();
+
+    // ===== HEADER SCROLL =====
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // ===== MENÚ MÓVIL =====
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    hamburger.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+      hamburger.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+    });
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ===== TRADUCCIONES =====
+    const translations = {
+      es: {
+        nav_historia: 'Nuestra Historia',
+        nav_menu: 'Galería',
+        nav_ubicacion: 'Ubicación',
+        nav_ordenar: 'Ordenar en línea',
+        header_ordenar: 'Ordenar en línea',
+        hero_badge: 'Auténtico sabor mexicano',
+        hero_titulo_1: 'Tamales que saben a casa',
+        hero_titulo_2: 'hechos con el alma',
+        hero_parrafo: 'Receta casera, masa y sazón que hacen un sabor excepcional. En Norma\'s Tamales cada tamal se prepara con dedicación y tradición.',
+        hero_cta_ordenar: 'Ordenar en línea',
+        hero_cta_menu: 'Ver galería',
+        hero_scroll: 'Descubre más',
+        historia_etiqueta: 'Nuestra esencia',
+        historia_titulo: 'Tradición que se siente en cada bocado',
+        historia_p1: 'Norma\'s Tamales nace del amor por la cocina mexicana y de una receta familiar que ha pasado de generación en generación. Cada tamal se envuelve a mano, con masa suave y sazonada al punto exacto.',
+        historia_p2: 'En Bay City, Texas, somos el lugar donde vecinos y visitantes encuentran el auténtico sabor de los tamales caseros, acompañados de un ambiente alegre y familiar.',
+        historia_slogan: '"Nuestra receta, masa y sazón hacen un sabor excepcional para ti."',
+        sello_texto: 'Hecho<br>a mano',
+        menu_etiqueta: 'Lo más pedido',
+        menu_titulo: 'Nuestra galería',
+        menu_desc: 'Una selección visual de nuestros platillos estrella. Visita el menú completo para ordenar en línea.',
+        cta_titulo: '¿Se te antoja un tamal?',
+        cta_desc: 'Ordena en línea y disfruta de nuestros tamales recién hechos, o llámanos para hacer tu pedido.',
+        cta_boton: 'Ordenar en línea ahora',
+        ubicacion_etiqueta: 'Encuéntranos',
+        ubicacion_titulo: 'Visítanos en Bay City',
+        ubicacion_desc: 'Estamos listos para recibirte con el mejor sazón mexicano.',
+        dir_titulo: 'Dirección',
+        tel_titulo: 'Teléfono',
+        horario_titulo: 'Horarios',
+        horario_lv: 'Lunes a Viernes',
+        horario_sab: 'Sábado',
+        horario_dom: 'Domingo',
+        horario_nota: '*Los horarios pueden variar. Te recomendamos llamar antes de visitarnos.',
+        footer_desc: 'Auténticos tamales mexicanos hechos con receta casera, masa suave y sazón excepcional en Bay City, TX.',
+        footer_navegacion: 'Navegación',
+        footer_contacto: 'Contacto',
+        footer_direccion: 'Dirección',
+        footer_ordenar: 'Ordenar en línea',
+        footer_derechos: 'Todos los derechos reservados'
+      },
+      en: {
+        nav_historia: 'Our Story',
+        nav_menu: 'Gallery',
+        nav_ubicacion: 'Location',
+        nav_ordenar: 'Order Online',
+        header_ordenar: 'Order Online',
+        hero_badge: 'Authentic Mexican flavor',
+        hero_titulo_1: 'Tamales that taste like home',
+        hero_titulo_2: 'made with soul',
+        hero_parrafo: 'Homemade recipe, masa and seasoning that make an exceptional flavor. At Norma\'s Tamales every tamal is prepared with dedication and tradition.',
+        hero_cta_ordenar: 'Order Online',
+        hero_cta_menu: 'View Gallery',
+        hero_scroll: 'Discover more',
+        historia_etiqueta: 'Our essence',
+        historia_titulo: 'Tradition you can taste in every bite',
+        historia_p1: 'Norma\'s Tamales was born from a love for Mexican cuisine and a family recipe passed down through generations. Every tamal is hand-wrapped, with soft, perfectly seasoned masa.',
+        historia_p2: 'In Bay City, Texas, we are the place where locals and visitors find the authentic taste of homemade tamales, accompanied by a joyful and family-friendly atmosphere.',
+        historia_slogan: '"Our recipe, masa and seasoning make an exceptional flavor for you."',
+        sello_texto: 'Hand<br>made',
+        menu_etiqueta: 'Most ordered',
+        menu_titulo: 'Our Gallery',
+        menu_desc: 'A visual selection of our signature dishes. Visit the full menu to order online.',
+        cta_titulo: 'Craving a tamal?',
+        cta_desc: 'Order online and enjoy our freshly made tamales, or call us to place your order.',
+        cta_boton: 'Order Online Now',
+        ubicacion_etiqueta: 'Find us',
+        ubicacion_titulo: 'Visit us in Bay City',
+        ubicacion_desc: 'We are ready to welcome you with the best Mexican flavor.',
+        dir_titulo: 'Address',
+        tel_titulo: 'Phone',
+        horario_titulo: 'Hours',
+        horario_lv: 'Monday to Friday',
+        horario_sab: 'Saturday',
+        horario_dom: 'Sunday',
+        horario_nota: '*Hours may vary. We recommend calling before visiting.',
+        footer_desc: 'Authentic Mexican tamales made with a homemade recipe, soft masa and exceptional seasoning in Bay City, TX.',
+        footer_navegacion: 'Navigation',
+        footer_contacto: 'Contact',
+        footer_direccion: 'Address',
+        footer_ordenar: 'Order Online',
+        footer_derechos: 'All rights reserved'
+      }
+    };
+
+    let currentLang = 'es';
+    const langEsBtn = document.getElementById('btn-es');
+    const langEnBtn = document.getElementById('btn-en');
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key] !== undefined) {
+          if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+            el.placeholder = translations[lang][key];
+          } else {
+            el.innerHTML = translations[lang][key];
+          }
+        }
+      });
+      langEsBtn.classList.toggle('active', lang === 'es');
+      langEsBtn.setAttribute('aria-pressed', lang === 'es');
+      langEnBtn.classList.toggle('active', lang === 'en');
+      langEnBtn.setAttribute('aria-pressed', lang === 'en');
+    }
+
+    langEsBtn.addEventListener('click', () => setLanguage('es'));
+    langEnBtn.addEventListener('click', () => setLanguage('en'));
+    setLanguage('es');
+  </script>
+</body>
+</html>
